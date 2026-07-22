@@ -18,3 +18,15 @@ elif avarage> =70:
         grade = "C"
         elif avarage >50:
             grade = "D"
+            else:
+                grade = "F"
+
+# Assign pass/fail status
+if avarage > = "50"
+else:
+    status = "Fail"
+
+    # Display report card
+    print("/n-----Student Report Card -----")
+    print("name:"name)
+    print("Subject 1:",mark1)
