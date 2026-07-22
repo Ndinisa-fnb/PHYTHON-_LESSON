@@ -1,0 +1,20 @@
+# grade_classifier.py
+ # Get learner details
+ name=(input("Enter learner name"))
+
+ mark1 = float(input("Enter mark for Subject 1:"))
+ mark2 = float(input("Enter mark for Subject 2:"))
+ mark3 = float(input("Enter mark for Subject 3:"))
+
+#Calculate average
+avarage = (mark1 + mark2 + mark3)/3
+
+# Assign grade
+if avarage > = 80:
+    grade = "A"
+elif avarage> =70:
+    grade ="B"
+    elif avarage > =60:
+        grade = "C"
+        elif avarage >50:
+            grade = "D"
